@@ -153,7 +153,7 @@ Vaults work like managed trading pools: you deposit USDC, and a vault manager tr
 ## Where to Go Next
 
 - Full skill reference: [SKILL.md](https://raw.githubusercontent.com/dipcoinlab/diptrade-cli/main/SKILL.md)
-- DipCoin website: <https://dipcoin.io>
+- DipCoin website: <https://www.diptrade.com/>
 - Vault discovery prompt: *"Find me a good vault to deposit into."*
 
 Vibe trading is simple, but it still uses real funds. Trade carefully and confirm every action before it is submitted.
