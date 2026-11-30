@@ -620,7 +620,7 @@ Patterns to remember:
 ## Where to Go Next
 
 - Full CLI reference: [SKILL.md](https://raw.githubusercontent.com/dipcoinlab/diptrade-cli/main/SKILL.md)
-- DipCoin website: <https://dipcoin.io>
+- DipCoin website: <https://www.diptrade.com/>
 - Vibe trading guide: [how-to-vibe-trading-on-dipcoin.md](how-to-vibe-trading-on-dipcoin.md)
 
 Once you can install the CLI, fund the DEX, open a small position, close it, and review history, you know the complete basic trading loop.
