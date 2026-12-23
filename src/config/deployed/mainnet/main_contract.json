@@ -1,0 +1,1015 @@
+{
+  "deployer": "0xf5fe6a868bae59c109f8fa82a139a5302bd11587c811606e9938cf435b0f3906",
+  "packages": [
+    "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001",
+    "0x9645033a540eaa77aaa4b5f0695759a14e8b7c250ea318ef403ce1d96a4a738f",
+    "0x3d11bc46bb4fbcdef7d17f69ac10e3a471d8f09cf104f94b5113dc2cd1c44fd2",
+    "0x857c7c6e50c5e6574966cf110897b99e8a510f8346b0a60a7604fb917b155086",
+    "0x92df31c1b3e14ac7e54d6e606341f36d2743a1cf45119fda4b4efb83d623276f",
+    "0x6671fbc069c94343bb217ea450993c3168cd8ecb433d1c6be339dafcfb53e68c",
+    "0x47f361827c432c2dc286946f73c497509e4ef986311a716af9efbe47db0e1cb4",
+    "0xcd35ff7f5d2a5fa8e9ed4d0147040c54d4a7dd19d08596d860be4712cdf7cf9b",
+    "0xa5b1b7a4cc8a765b422f41b8cfbc43553574f5731abdfa038df8d3cce09efec9",
+    "0x823cb0b6cb6f011e49eacc6997df7da0b4da8bef6b42f272bd7a287ec8284eb1",
+    "0x4eb5e372cf647e23deac77500864ec514aaff23f205654d486092720ccf733df",
+    "0xf75a0a60bd14656fcdb01c0cb8ffead88153b9c917e272d27bd276b64ea7cd96"
+  ],
+  "vaultPackage": "0xf75a0a60bd14656fcdb01c0cb8ffead88153b9c917e272d27bd276b64ea7cd96",
+  "objects": {
+    "ExchangeAdminCap": {
+      "id": "0x11d6aebffbd2bd7e149bfa73353d8bfa57942e67da0d730fec65b8c8edaaa7fe",
+      "owner": "Owned",
+      "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::roles::ExchangeAdminCap",
+      "package_version": 1
+    },
+    "UnlimitedMintCap": {
+      "id": "0x1ec66a5aacca2b9f29142521f6e57a67817519bc3e6a644084b84f189f679c84",
+      "owner": "Owned",
+      "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::coin::UnlimitedMintCap",
+      "package_version": 1
+    },
+    "FundingRateCap": {
+      "id": "0x30108f0185312b9cb6ef09a6f997e00bda4dabba708ce3e9aad86ed04bd31a81",
+      "owner": "Owned",
+      "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::roles::FundingRateCap",
+      "package_version": 1
+    },
+    "SubAccounts": {
+      "id": "0x3ad8c911dff3ee0aeeaf86f0c7e7a540a23743477e831d14f62b63e58fb8eb0d",
+      "owner": "Shared",
+      "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::sub_accounts::SubAccounts",
+      "package_version": 1
+    },
+    "Currency": {
+      "id": "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7",
+      "owner": "Immutable",
+      "dataType": "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+      "package_version": 1
+    },
+    "ExchangeManagerCap": {
+      "id": "0x5fa8191d16477f6163d5fa049a2f94c4f322e5926914eab2fc6061cca0af7eec",
+      "owner": "Owned",
+      "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::roles::ExchangeManagerCap",
+      "package_version": 1
+    },
+    "TxIndexer": {
+      "id": "0x5dd7fa4c14b88167458df2ea281f4253213137ef4cd91d9b83fb56d0494f6741",
+      "owner": "Shared",
+      "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::sub_accounts::TxIndexer",
+      "package_version": 1
+    },
+    "UpgradeCap": {
+      "id": "0x6223948f84422c2ba80dcb5673fa55403a4bc3ffa59bbe601f9f76595635cfce",
+      "owner": "Owned",
+      "dataType": "0x2::package::UpgradeCap",
+      "package_version": 1
+    },
+    "MintManager": {
+      "id": "0x76a3153aebe73c89e8aba09658e60d4b8693d45fc2837b7a78e5ce86437397a5",
+      "owner": "Shared",
+      "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::coin::MintManager",
+      "package_version": 1
+    },
+    "DeleveragingCap": {
+      "id": "0x874eaedcedfdd6804315724a8ec1586648c9d1ce5c623b43c8332c928f454001",
+      "owner": "Owned",
+      "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::roles::DeleveragingCap",
+      "package_version": 1
+    },
+    "OrderStatus": {
+      "id": "0xd781bcc4104c09190726de68325da59cd101269681e121e3174517a154a50806",
+      "owner": "Shared",
+      "dataType": "0x2::table::Table<vector<u8>, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::order::OrderStatus>",
+      "package_version": 1
+    },
+    "ProtocolConfig": {
+      "id": "0xdeff2ed27dfe5402e38d60b090a7dcf9b4842c16ec63e472119272173603dfd8",
+      "owner": "Shared",
+      "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::protocol::ProtocolConfig",
+      "package_version": 1
+    },
+    "Bank": {
+      "id": "0x3cc2bfbe6b9dc346f3f27a47b4b0c9eaaf0143c0c704726a1513a1e8c5d9a4c1",
+      "owner": "Shared",
+      "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::bank::Bank<0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC>",
+      "package_version": 1
+    },
+    "BankTable": {
+      "owner": "Shared",
+      "id": "0x9c78b1bb63de6ceece5be85a7dd6af77bf57a7a989bb51f27e4a2fbabf0ca2db",
+      "dataType": "0x2::table::Table<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::bank::BankAccount>",
+      "package_version": 1
+    },
+    "VaultConfig": {
+      "id": "0x69bae0c198f83acf12656a247dfe85467819139560968669f14b4df0abe8efd7",
+      "owner": "Shared",
+      "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::vault::VaultConfig",
+      "package_version": 1
+    },
+    "PriceFeed": {
+      "id": "0x7740de52df896ff8296ed010c67c8604669263c43cf43daa685e7188b6a8bbe4",
+      "owner": "Shared",
+      "dataType": "0x857c7c6e50c5e6574966cf110897b99e8a510f8346b0a60a7604fb917b155086::price_feed::PriceFeed",
+      "package_version": 4
+    }
+  },
+  "marketAliases": {
+    "SPACEX-PERP": "SPCX-PERP"
+  },
+  "markets": {
+    "ETH-PERP": {
+      "Config": {
+        "symbol": "ETH-PERP",
+        "quoteAssetSymbol": "USDC",
+        "quoteAssetName": "Circle USD",
+        "baseAssetSymbol": "ETH",
+        "baseAssetName": "Ethereum",
+        "defaultLeverage": "3000000000000000000",
+        "minOrderPrice": "50000000000000000000",
+        "maxOrderPrice": "50000000000000000000000",
+        "tickSize": "10000000000000000",
+        "minTradeQty": "10000000000000000",
+        "maxTradeQtyLimit": "1000000000000000000000",
+        "maxTradeQtyMarket": "100000000000000000000",
+        "stepSize": "10000000000000000",
+        "mtbLong": "20000000000000000",
+        "mtbShort": "20000000000000000",
+        "maxAllowedOIOpen": [
+          "5000000000000000000000000",
+          "5000000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000"
+        ],
+        "initialMarginReq": "45000000000000000",
+        "maintenanceMarginReq": "30000000000000000",
+        "defaultMakerFee": "150000000000000",
+        "defaultTakerFee": "550000000000000",
+        "maxFundingRate": "1000000000000000",
+        "maxAllowedPriceDiffInOP": "1000000000000000000",
+        "feePool": "0x05ada716962dec8788b53ddad34827ffe46acfe16bfe9d7d064838fcda285073",
+        "gasPool": "0xefb4808ca08bd25f9edc4017d036ad8bd451d7674b11e0b322bc8b1a98d46e10",
+        "tradingStartTime": 1760428800000,
+        "priceInfoFeedId": "ff61491a931112ddf1bd8147cd1b641375f79f5825126d665480874634fd0ace"
+      },
+      "Objects": {
+        "BankAccount": {
+          "id": "0xffbc8426c131a77df9a694860170c2032958b2d1554fdab841c773175aa74495",
+          "owner": "Owned",
+          "dataType": "0x2::dynamic_field::Field<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::bank::BankAccount>",
+          "package_version": 1
+        },
+        "Perpetual": {
+          "id": "0xde1bf347fbbc36e318bbe425a7f60fae5fd5fee690cc5e649e1cfcebf239a8af",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PositionsTable": {
+          "owner": "Shared",
+          "id": "0xe99695623b81fce940322e02ed987b36574269e92156a01996ee134af2707d57",
+          "dataType": "0x2::table::Table<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::position::Position>",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0x9193fd47f9a0ab99b6e365a464c8a9ae30e6150fc37ed2a89c1586631f6fc4ab",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "BTC-PERP": {
+      "Config": {
+        "symbol": "BTC-PERP",
+        "quoteAssetSymbol": "USDC",
+        "quoteAssetName": "Circle USD",
+        "baseAssetSymbol": "BTC",
+        "baseAssetName": "Bitcoin",
+        "defaultLeverage": "3000000000000000000",
+        "minOrderPrice": "500000000000000000000",
+        "maxOrderPrice": "500000000000000000000000",
+        "tickSize": "100000000000000000",
+        "minTradeQty": "1000000000000000",
+        "maxTradeQtyLimit": "100000000000000000000",
+        "maxTradeQtyMarket": "10000000000000000000",
+        "stepSize": "1000000000000000",
+        "mtbLong": "20000000000000000",
+        "mtbShort": "20000000000000000",
+        "maxAllowedOIOpen": [
+          "5000000000000000000000000",
+          "5000000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000"
+        ],
+        "initialMarginReq": "45000000000000000",
+        "maintenanceMarginReq": "30000000000000000",
+        "defaultMakerFee": "150000000000000",
+        "defaultTakerFee": "550000000000000",
+        "maxAllowedPriceDiffInOP": "1000000000000000000",
+        "maxFundingRate": "1000000000000000",
+        "feePool": "0x05ada716962dec8788b53ddad34827ffe46acfe16bfe9d7d064838fcda285073",
+        "gasPool": "0xefb4808ca08bd25f9edc4017d036ad8bd451d7674b11e0b322bc8b1a98d46e10",
+        "tradingStartTime": 1760428800000,
+        "priceInfoFeedId": "e62df6c8b4a85fe1a67db44dc12de5db330f7ac66b72dc658afedf0f4a415b43"
+      },
+      "Objects": {
+        "Perpetual": {
+          "id": "0xa1f462298fbb15f537023060dda3e56e4a2071146fcecfad521d7f7be3d2f5b2",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "BankAccount": {
+          "id": "0xe4658273ea30f716d6f3abf72a2f9d2e5099d8f35d1f89f650447c7aa6c71cca",
+          "owner": "Owned",
+          "dataType": "0x2::dynamic_field::Field<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::bank::BankAccount>",
+          "package_version": 1
+        },
+        "PositionsTable": {
+          "owner": "Shared",
+          "id": "0xa155915bf30421843902ce952b2567d774b1454035003aa426b9bdb60132dc95",
+          "dataType": "0x2::table::Table<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::position::Position>",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0x9a62b4863bdeaabdc9500fce769cf7e72d5585eeb28a6d26e4cafadc13f76ab2",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "SUI-PERP": {
+      "Config": {
+        "symbol": "SUI-PERP",
+        "quoteAssetSymbol": "USDC",
+        "quoteAssetName": "Circle USD",
+        "baseAssetSymbol": "SUI",
+        "baseAssetName": "Sui",
+        "defaultLeverage": "3000000000000000000",
+        "minOrderPrice": "1000000000000000000",
+        "maxOrderPrice": "100000000000000000000",
+        "tickSize": "1000000000000000",
+        "minTradeQty": "1000000000000000000",
+        "maxTradeQtyLimit": "1000000000000000000000000",
+        "maxTradeQtyMarket": "100000000000000000000000",
+        "stepSize": "10000000000000000",
+        "mtbLong": "20000000000000000",
+        "mtbShort": "20000000000000000",
+        "maxAllowedOIOpen": [
+          "5000000000000000000000000",
+          "5000000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000"
+        ],
+        "initialMarginReq": "45000000000000000",
+        "maintenanceMarginReq": "30000000000000000",
+        "defaultMakerFee": "150000000000000",
+        "defaultTakerFee": "550000000000000",
+        "maxFundingRate": "1000000000000000",
+        "maxAllowedPriceDiffInOP": "100000000000000000",
+        "feePool": "0x05ada716962dec8788b53ddad34827ffe46acfe16bfe9d7d064838fcda285073",
+        "gasPool": "0xefb4808ca08bd25f9edc4017d036ad8bd451d7674b11e0b322bc8b1a98d46e10",
+        "tradingStartTime": 1760428800000,
+        "priceInfoFeedId": "0x23d7315113f5b1d3ba7a83604c44b94d79f4fd69af77f804fc7f920a6dc65744"
+      },
+      "Objects": {
+        "BankAccount": {
+          "id": "0xe9f9bd7c93ad4753fe01197faba7d4287b4a0579af007cf94e06fb4733283b7a",
+          "owner": "Owned",
+          "dataType": "0x2::dynamic_field::Field<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::bank::BankAccount>",
+          "package_version": 1
+        },
+        "Perpetual": {
+          "id": "0xf23df86c9c83942fbd0ceeab05212e383f334cb2ec480ee55d66cbdba8358d01",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PositionsTable": {
+          "owner": "Shared",
+          "id": "0xae6251d9f16b8a77109d1472d0946459ceab64b8d6bb1717067dee1e22fb06c0",
+          "dataType": "0x2::table::Table<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::position::Position>",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0x801dbc2f0053d34734814b2d6df491ce7807a725fe9a01ad74a07e9c51396c37",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "BNB-PERP": {
+      "Config": {
+        "symbol": "BNB-PERP",
+        "quoteAssetSymbol": "USDC",
+        "quoteAssetName": "Circle USD",
+        "baseAssetSymbol": "BNB",
+        "baseAssetName": "BNB",
+        "defaultLeverage": "3000000000000000000",
+        "minOrderPrice": "100000000000000000000",
+        "maxOrderPrice": "10000000000000000000000",
+        "tickSize": "10000000000000000",
+        "minTradeQty": "1000000000000000",
+        "maxTradeQtyLimit": "80000000000000000000",
+        "maxTradeQtyMarket": "40000000000000000000",
+        "stepSize": "1000000000000000",
+        "mtbLong": "20000000000000000",
+        "mtbShort": "20000000000000000",
+        "maxAllowedOIOpen": [
+          "5000000000000000000000000",
+          "5000000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000"
+        ],
+        "initialMarginReq": "95000000000000000",
+        "maintenanceMarginReq": "45000000000000000",
+        "defaultMakerFee": "100000000000000",
+        "defaultTakerFee": "300000000000000",
+        "maxFundingRate": "10000000000000000",
+        "maxAllowedPriceDiffInOP": "100000000000000000",
+        "feePool": "0x2b1dc952ec7c846ff44c1727b820afd694e96e161730be3352d32d1bfa27dc2d",
+        "gasPool": "0xf33822b98b162394c7a6126832b202043e7577c7c40f2d4e61fa0ec994148957",
+        "insuranceActivePool": "0xf761958d070d46dffb25e462091f4e50f1e4dc70b6c84db0d6bea7fabd9270f1",
+        "insuranceSecurityPool": "0x554081b6a7a8484bce2200a789b836241ec124dbe22d5f5e499e5ed963af032b",
+        "tradingStartTime": 1761880800000,
+        "priceInfoFeedId": "0x2f95862b045670cd22bee3114c39763a4a08beeb663b145d283c31d7d1101c4f"
+      },
+      "Objects": {
+        "BankAccount": {
+          "id": "0x7ef951ddd8b9ec2bf525a5403c705ed6e587cf4dc372a63aa5379e815ab9b601",
+          "owner": "Owned",
+          "dataType": "0x2::dynamic_field::Field<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::bank::BankAccount>",
+          "package_version": 1
+        },
+        "Perpetual": {
+          "id": "0xd4c9de6fd4fca305921d7b0fe41d28ce2d4e74389d471e6089e4ef2222049f6a",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PositionsTable": {
+          "owner": "Shared",
+          "id": "0x49a00a7bb7776cc4b7cbdc43be6ab6ce3b763157bafc8259959730ecb48efee7",
+          "dataType": "0x2::table::Table<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::position::Position>",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0x9c6e77f0ecfc46aac395e21c52ccb96518f85acacae743c5b47f4ca5e29826c3",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "SOL-PERP": {
+      "Config": {
+        "symbol": "SOL-PERP",
+        "quoteAssetSymbol": "USDC",
+        "quoteAssetName": "Circle USD",
+        "baseAssetSymbol": "SOL",
+        "baseAssetName": "SOL",
+        "defaultLeverage": "3000000000000000000",
+        "minOrderPrice": "1000000000000000000",
+        "maxOrderPrice": "1000000000000000000000",
+        "tickSize": "10000000000000000",
+        "minTradeQty": "100000000000000000",
+        "maxTradeQtyLimit": "500000000000000000000",
+        "maxTradeQtyMarket": "250000000000000000000",
+        "stepSize": "100000000000000000",
+        "mtbLong": "20000000000000000",
+        "mtbShort": "20000000000000000",
+        "maxAllowedOIOpen": [
+          "5000000000000000000000000",
+          "5000000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000"
+        ],
+        "initialMarginReq": "45000000000000000",
+        "maintenanceMarginReq": "25000000000000000",
+        "defaultMakerFee": "100000000000000",
+        "defaultTakerFee": "300000000000000",
+        "maxFundingRate": "10000000000000000",
+        "maxAllowedPriceDiffInOP": "100000000000000000",
+        "feePool": "0x2b1dc952ec7c846ff44c1727b820afd694e96e161730be3352d32d1bfa27dc2d",
+        "gasPool": "0xf33822b98b162394c7a6126832b202043e7577c7c40f2d4e61fa0ec994148957",
+        "insuranceActivePool": "0x126ddbeff057c8e9624893c88c51add104a81d7ba63f1c4aa0dceb2ffd119b8d",
+        "insuranceSecurityPool": "0x554081b6a7a8484bce2200a789b836241ec124dbe22d5f5e499e5ed963af032b",
+        "tradingStartTime": 1761880800000,
+        "priceInfoFeedId": "0xef0d8b6fda2ceba41da15d4095d1da392a0d2f8ed0c6c7bc0f4cfac8c280b56d"
+      },
+      "Objects": {
+        "Perpetual": {
+          "id": "0x344b85c89d4d27e0b9efd037a7804f098e3423697bbd8e0c74198d213b5630f1",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "BankAccount": {
+          "id": "0x7fa497f786cf571fc64912b5fd4d92588afc0349bee412f846f735cadfc1e4f4",
+          "owner": "Owned",
+          "dataType": "0x2::dynamic_field::Field<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::bank::BankAccount>",
+          "package_version": 1
+        },
+        "PositionsTable": {
+          "owner": "Shared",
+          "id": "0xca2b0b7cc8009b8fc3feaa4f4a0b07c7eb650ad8928b70a9d2bbf81a45dc05d8",
+          "dataType": "0x2::table::Table<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::position::Position>",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0x9d0d275efbd37d8a8855f6f2c761fa5983293dd8ce202ee5196626de8fcd4469",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "XRP-PERP": {
+      "Config": {
+        "symbol": "XRP-PERP",
+        "quoteAssetSymbol": "USDC",
+        "quoteAssetName": "Circle USD",
+        "baseAssetSymbol": "XRP",
+        "baseAssetName": "XRP",
+        "defaultLeverage": "3000000000000000000",
+        "minOrderPrice": "100000000000000000",
+        "maxOrderPrice": "100000000000000000000",
+        "tickSize": "100000000000000",
+        "minTradeQty": "1000000000000000000",
+        "maxTradeQtyLimit": "40000000000000000000000",
+        "maxTradeQtyMarket": "20000000000000000000000",
+        "stepSize": "1000000000000000000",
+        "mtbLong": "20000000000000000",
+        "mtbShort": "20000000000000000",
+        "maxAllowedOIOpen": [
+          "5000000000000000000000000",
+          "5000000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "2500000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000",
+          "1000000000000000000000000"
+        ],
+        "initialMarginReq": "45000000000000000",
+        "maintenanceMarginReq": "25000000000000000",
+        "defaultMakerFee": "100000000000000",
+        "defaultTakerFee": "300000000000000",
+        "maxFundingRate": "10000000000000000",
+        "maxAllowedPriceDiffInOP": "100000000000000000",
+        "feePool": "0x2b1dc952ec7c846ff44c1727b820afd694e96e161730be3352d32d1bfa27dc2d",
+        "gasPool": "0xf33822b98b162394c7a6126832b202043e7577c7c40f2d4e61fa0ec994148957",
+        "insuranceActivePool": "0x33209a363e541350bcd1d49e9d63a051ce5f9822d242820d7ab192ebf389f00b",
+        "insuranceSecurityPool": "0x554081b6a7a8484bce2200a789b836241ec124dbe22d5f5e499e5ed963af032b",
+        "tradingStartTime": 1761880800000,
+        "priceInfoFeedId": "0xec5d399846a9209f3fe5881d70aae9268c94339ff9817e8d18ff19fa05eea1c8"
+      },
+      "Objects": {
+        "BankAccount": {
+          "id": "0xac495bad2c78ccbd758dbe05e447ddcb5e30c282fef87bb0230e895e62a3c11a",
+          "owner": "Owned",
+          "dataType": "0x2::dynamic_field::Field<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::bank::BankAccount>",
+          "package_version": 1
+        },
+        "Perpetual": {
+          "id": "0x7ae0f065a987c1456edaf0b7e4d00fcc51fbd03407139a050ca84faabf54049f",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PositionsTable": {
+          "owner": "Shared",
+          "id": "0x61dfd7df986027f1e08277e015e8110930369987bf16054475ec415dc7105234",
+          "dataType": "0x2::table::Table<address, 0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::position::Position>",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0x93bfda25cb6b1653a9c769e8216014bd2c06997f3edb479566761fbf2abf6ac2",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "HYPE-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xcac72eb61b217e69fd501f97928f47b4d4a4f748d4d4d671313c8484fe7d78f2",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0x1c047be615eaa5a87afa0e111b20a512dd6c0f4a1f0f691693cf852c1768f35d",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "DOGE-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xffad6d1e17715e342e29a510eba3e6e3364895fb47b7e1034e227ac93f96cee3",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0xd59a5f5173424ba725a7d033d86f2eadf2745f87a908bd27e1d27339eff598ce",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "LTC-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x3c2fd2048f0fc33d305f0e0d88422e17bf7278f581c11d639b0de42121fa0aaa",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0x38bff6edbebb69ebf0c00c085789608986acdcf78186766cce10f0aae18bb465",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "ZEC-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xcb6d2f125dfd05c31bed5f90fe34f7830ab04d795b4be7f26d5bfc25346d8b82",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0xcc0f04f341b08fa9f1079f760d6dee779e6fdd46e50594eb931bce07f80c05d3",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "LINK-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x20e05ebcf5767d612a3703368f60c75ef143dca7b87b648ebbe8735dedb3bef8",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0xd26b7be498beb5e6eb0e99b644021d0e603af12ff58f2728ea87202f2578e5cc",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "AAVE-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x9631f33dc144dbb734fd719e412650ebebfa2db24e7a3251afb5b11a92efea01",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0x4d1862d9ca2ad1f054f606220c22e0bcf37330d57bb82baa2063fd8193fc24ae",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "TRUMP-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x975975cc3d44b8ce7716b7763c2b6120316a02a0b2344bb1ba98a305b14e9084",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0xd0835474be8cfcc7be4e02fc1bcd85dbdf11a54d061edc302e611ca304f57b14",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "PAXG-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x140c00316ab68f7eab8ab082bc8b4ff7e8111a619f473f89f5cd3c2a28c98a6b",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0x78394446b806dcd3b26011b1c7fcfab104f95b718299bc98ff730983105bf943",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "AXS-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xc305336d6eb9d7abad04972352c428cb6ef285c52cca9b1b7442481cd5bf320f",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0x277be485cc4a095733f1e4938b5e0195a1718aaf9951afd5803095b7808016fa",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "TRX-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xa33248a13df12efaef9d78287df73f0e9983ca2c0a05f13495491644ca29f212",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0x34d6e013b9dcb3a899f69dda802af9a8afa2193e4049683479c395ea9a5cfbb8",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "ADA-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x0c61742f28acba6a0769f3058cf1c1171fa03bc8385d74162e487d23ae4bc45b",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        },
+        "PriceInfoObject": {
+          "owner": "Shared",
+          "id": "0xf28e4e40a96948a19805fe76a4da373a262daac47588bac78d73033bce7b5a38",
+          "dataType": "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e::price_info::PriceInfo",
+          "package_version": 1
+        }
+      }
+    },
+    "XAU-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xa7a28cedd06124b4997aa7a3869b1cf5b060100fb030e96a0aece7b883b4551e",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "CL-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x52cc6e631906db27fea4c99675c8b9789a8f9dffba75d6b3b7fcec0815651b52",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "TSLA-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xc4d350983a3084c27af1fa8d6c5710729913edf3fc5175c0c189804447590e62",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "MU-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xc6fde16610fedb827b0583f67e74ec9114e5718e1df2f1be72f8e77d58110883",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "AMD-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xf45f55750104577a1e049b6f0b32b5dfa485d32eefb832b418d9850d8f467566",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "CRCL-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xdce7fc28b1227544b29c6d96155489042009dd600fa525a2d37e987f2a5a78db",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "INTC-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x7c0fac839889b26029ab5e5bd61b4bb0afde176c122c63d84eda72e95165c510",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "SNDK-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x98d3c47345a3fcf5968e0ffb8c7642b6f2b726f79d8342006c05a00120449fc6",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "SAMSUNG-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x913d14d46abb69b230fef3d4b117ca7cf67d81aa948f79c9ca614cc54a0c545d",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "SKHYNIX-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xbd59fcac96e8d538bd9dde77a8bb8e002c1d919d88076c2a875a1fd7155c4ab6",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "AAPL-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x99612882692fc07011ce6e0c028da65602a40645d08df3183dead13add0aacb5",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "AMZN-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x0d196545061b61dccfca7d5a639b79d538892ed50e3cf2d0ab544e5ed63fc773",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "GOOGL-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xc717b55a452ed3afd07ce3ab393d41c85aa60d64970d6b910a63a8ead574c9c1",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "META-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x2baf5df6d3b78251aff3a722a795cd75595d03562aa4c6901355341ce06bd4aa",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "MSTR-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x2882b9902edfc639a0210c5610973541c308bf780dd9307bf3555c5cd559e387",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "MSFT-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x1312999d1bbc01b50cce6cec2ee7c81cd00bcd1c263bcaeeb8a2a85437ff447c",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "NVDA-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xae66f885710dea68c40c8cd46c641beae162cd79e29ec54ff4d282aaf1c99daf",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "BZ-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x954f7ddacf37d695ee421ef0d4a58cd5df43012f6154bd30de7ab5a4fe6db72e",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "XAG-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x6c8b83485322772d34f94202237df81fb473dd1975a9fa1d6371864129507a63",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "SPCX-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x3b80dfa4e5b9664e4bee3d93e37e1d27067f9f1a2c6f6406aa51c891895872c1",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "STX-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x3d39514a9283d867000d07c152433ab9a64a4ec2dc716aec317280e2c137fdf1",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "WDC-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xb29e3a18eb44afee0d2e0cda9990510f34a2a91b07adfb793d776a4dc1a6bc42",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "S&P500-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x0097068469ed7ea5ad9a7f42b7cf862cccc7522f3266fd1a62fecd0e47e29aff",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "NDX100-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xf3309d93c73ca1d0e0f8b73a25669b311ef03b72590a05f7cc1fb1a45454617b",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "KR200-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0xad93c7748593c43a8c4749d9a1d1a5d1dc191863b23d40c3c63cb599ee7cf332",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    },
+    "JP225-PERP": {
+      "Objects": {
+        "Perpetual": {
+          "id": "0x387a853bf2cdea450045fb5672da386f61c511971f4b6beed17c714c4069cb41",
+          "owner": "Shared",
+          "dataType": "0x978fed071cca22dd26bec3cf4a5d5a00ab10f39cb8c659bbfdfbec4397241001::perpetual::Perpetual",
+          "package_version": 1
+        }
+      }
+    }
+  }
+}
