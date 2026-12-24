@@ -11,6 +11,8 @@ import { API_ENDPOINTS, DECIMALS, TESTNET_ONBOARDING_MESSAGE, PYTH_CONFIG } from
 import { HttpClient } from "../services/httpClient";
 import {
   getOrderMessageForUIWallet,
+  parseMarketEpoch,
+  ORDER_PAYLOAD_VERSION,
   executeTxBlock,
   signAndExecuteTransactionWithFreshGas,
   getOraclePrice as getOnChainOraclePrice,
@@ -321,6 +323,36 @@ export class DipTradePerpSDK {
   }
 
   /**
+   * Payload fields that bind a signature to the market's current epoch. Fetched for every
+   * placement, never from the trading-pair cache, because a rebase changes the epoch.
+   * Spread into both the signed order and the request body so the two cannot differ.
+   */
+  private async getOrderMarketFields(symbol: string, market: string) {
+    const pairs = await this.getTradingPairs();
+    if (!pairs.status) {
+      throw new Error(`Cannot sign order: failed to load market info (${pairs.error})`);
+    }
+    const perpId = this.normalizeSuiAddress(market);
+    const pair = pairs.data?.find(
+      (p) =>
+        p.symbol?.toUpperCase() === symbol.toUpperCase() &&
+        typeof p.perpId === "string" &&
+        this.normalizeSuiAddress(p.perpId) === perpId
+    );
+    if (!pair) {
+      throw new Error(`Cannot sign order: PerpetualID ${market} is not the ${symbol} market`);
+    }
+    try {
+      return {
+        payloadVersion: ORDER_PAYLOAD_VERSION,
+        marketEpoch: parseMarketEpoch(pair.marketEpoch),
+      };
+    } catch (error) {
+      throw new Error(`${symbol}: ${formatError(error)}`);
+    }
+  }
+
+  /**
    * Place an order
    * @param params Order parameters
    * @returns Order response
@@ -391,9 +423,12 @@ export class DipTradePerpSDK {
       const expirationBN = new BigNumber(0);
       const saltBN = new BigNumber(+new Date());
 
+      const marketFields = await this.getOrderMarketFields(symbol, market);
+
       // Build main order object
       // Note: market must be the PerpetualID (e.g., "0xc1b1cf3d774bcfcbd6d71158a4259f2d99fccbf64ffc34f32700f8a771587d99")
       const order = {
+        ...marketFields,
         market: market,
         creator: orderCreator,
         isLong: side === OrderSide.BUY,
@@ -414,6 +449,7 @@ export class DipTradePerpSDK {
       if (tpTriggerPrice) {
         tpSalt = new BigNumber(Date.now() + 1);
         tpOrder = {
+          ...marketFields,
           market: order.market,
           creator: orderCreator,
           isLong: !order.isLong,
@@ -438,6 +474,7 @@ export class DipTradePerpSDK {
       if (slTriggerPrice) {
         slSalt = new BigNumber(Date.now() + 2);
         slOrder = {
+          ...marketFields,
           market: order.market,
           creator: orderCreator,
           isLong: !order.isLong,
@@ -494,6 +531,7 @@ export class DipTradePerpSDK {
         clientId,
         reduceOnly,
         orderSignature,
+        ...marketFields,
       };
 
       // Add TP parameters if exists
@@ -888,11 +926,13 @@ export class DipTradePerpSDK {
       const expirationBN = new BigNumber(0);
       const saltBN = new BigNumber(+new Date());
       const slSaltBN = saltBN.plus(1);
+      const marketFields = await this.getOrderMarketFields(symbol, market);
       const planPayloadBase = {
         symbol,
         side,
         leverage: leverageWei,
         creator: orderCreator,
+        ...marketFields,
       };
 
       const sendPlanCloseRequest = async (payload: Record<string, any>) => {
@@ -935,6 +975,7 @@ export class DipTradePerpSDK {
             : new BigNumber(0);
 
         const tpOrder = {
+          ...marketFields,
           market,
           creator: orderCreator,
           isLong: !isLong,
@@ -991,6 +1032,7 @@ export class DipTradePerpSDK {
             : new BigNumber(0);
 
         const slOrder = {
+          ...marketFields,
           market,
           creator: orderCreator,
           isLong: !isLong,
