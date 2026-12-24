@@ -1,7 +1,11 @@
 // Copyright (c) 2025 Dipcoin LLC
 // SPDX-License-Identifier: Apache-2.0
 
-export { getOrderMessageForUIWallet } from "./order-signer";
+export {
+  getOrderMessageForUIWallet,
+  parseMarketEpoch,
+  ORDER_PAYLOAD_VERSION,
+} from "./order-signer";
 export type { Order } from "./order-signer";
 
 export {

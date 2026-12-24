@@ -35,6 +35,8 @@ export enum OrderSide {
 export interface TradingPair {
   symbol: string;
   perpId: string; // PerpetualID
+  /** Current order-signing epoch of the market. Required to sign an order. */
+  marketEpoch?: number | string;
   coinName?: string;
   maxLeverage?: string;
   [key: string]: any; // Allow additional fields
